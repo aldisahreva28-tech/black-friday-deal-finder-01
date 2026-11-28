@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Verdict — Real Black Friday &amp; Cyber Monday Deals, Checked 28 Nov 2026</title>
+<meta name="description" content="A deal finder of real Black Friday and Cyber Monday deals, each checked on 28 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="kicker">Black Friday 2026 · Cyber Monday 30 Nov</p>
+    <h1>Deal Verdict</h1>
+    <p class="tagline">Real Black Friday deals, checked by hand — with an honest verdict on each one: a new low, a strong price, or just a routine sale.</p>
+    <p class="checked" id="checked-note"></p>
+  </div>
+</header>
+
+<main>
+  <section class="stats" id="stats" aria-label="Deal statistics"></section>
+
+  <section class="toolbar" aria-label="Search and filter deals">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Search a product, store or category…" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="category"><option value="all">All categories</option></select>
+    </label>
+    <label>Store
+      <select id="store"><option value="all">All stores</option></select>
+    </label>
+    <label>Minimum discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="verdict">Best verdict first</option>
+        <option value="discount">Biggest discount</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="price-low">Lowest price</option>
+        <option value="price-high">Highest price</option>
+      </select>
+    </label>
+  </section>
+
+  <div class="chips" role="group" aria-label="Filter by verdict">
+    <button type="button" data-verdict="all" class="chip active">All verdicts</button>
+    <button type="button" data-verdict="new-low" class="chip">New lows</button>
+    <button type="button" data-verdict="strong" class="chip">Strong deals</button>
+    <button type="button" data-verdict="routine" class="chip">Routine sales</button>
+    <button type="button" data-verdict="inflated" class="chip">Inflated</button>
+  </div>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <section class="how">
+    <h2>How each deal was checked</h2>
+    <p>Every price on this page was read on <strong>28 November 2026</strong> from the store named on the card, or from a deals source that names the store (The Shortcut, Bee Bulletin, Mashable’s Black Friday ads roundup, The Verge, Yahoo Shopping, 9to5Toys, or the store’s own Black Friday release). The source is printed on every card, so you can check it yourself.</p>
+    <p>The verdict is the point of this site. <strong>New low</strong> means the lowest price reported for that product this season. <strong>Strong deal</strong> means a real cut — usually 30% or more, or a big dollar saving. <strong>Routine sale</strong> means a fair but small cut, or a price another store beats. <strong>Inflated</strong> means the discount is built on a padded list price. Prices move fast during Black Friday weekend, so the sale price is the one seen at the check time, not a promise.</p>
+    <p>“View at store” opens the store’s own search for that product, so you land on the store’s listing for it.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Verdict — built for the make.fun Black Friday deal finder bounty. Prices checked 28 Nov 2026. Not affiliated with any store listed.</p>
+</footer>
+</body>
+</html>
